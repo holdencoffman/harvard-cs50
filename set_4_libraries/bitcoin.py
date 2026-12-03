@@ -12,15 +12,13 @@ def get_coins():
     return num_coins
 
 def retrieve_price(api_key):
-    payload = {'api_key': api_key}
+    payload = {'apiKey': api_key}
     bitcoin_url = 'https://rest.coincap.io/v3/assets/bitcoin'
     try:
         response = rq.get(bitcoin_url, params=payload).json()
     except Exception:
         sys.exit('The api call failed.')
     return float(response.get('data').get('priceUsd'))
-    # TODO: Having an issue with the handling of the json object that was parsed and assigned to the response variable
-
 
 def main():
     num_coins = get_coins()
