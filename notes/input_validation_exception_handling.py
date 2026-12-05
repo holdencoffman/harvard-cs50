@@ -1,10 +1,10 @@
 def exception_handler():
     while True:
-            try:
-                    x = int(input('Please enter a number:\n'))
-                    break
-            except ValueError:
-                    print('Oops! That was not a valid number. Try again...')
+        try:
+            x = int(input('Please enter a number:\n'))
+            break
+        except ValueError:
+            print('Oops! That was not a valid number. Try again...')
 
 exception_handler()
 
